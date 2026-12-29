@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "unstable_story",
+  "version": "4.0.0",
+  "name": "Unstable Story Mode",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "us.StoryClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "vexbot": "*"
+  }
+}
